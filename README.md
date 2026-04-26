@@ -3,14 +3,21 @@
 <!--
 **amorales-usf/amorales-usf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Ava Morales 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a first-year finance student at the University of South Florida.
+
+## Interests
+I am interested in finance, accounting, financial management, and data-driven decision making in business.
+
+## Currently Learning
+- Financial Accounting  
+- Managment  
+- Business Calculus  
+- Python for Business
+- Communications
+- Git & GitHub
+
+## Career Goals
+I am working toward a career in accounting or financial management, with a focus on corporate finance and financial analysis.
