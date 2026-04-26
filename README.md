@@ -6,7 +6,7 @@
 # Hi, I'm Ava Morales 👋
 
 ## About Me
-I am a first-year finance student at the University of South Florida.
+I am a student at the University of South Florida majoing in finance.
 
 ## Interests
 I am interested in finance, accounting, financial management, and data-driven decision making in business.
